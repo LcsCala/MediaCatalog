@@ -1,0 +1,15 @@
+build/
+*.class
+*.war
+.metadata/
+Servers/
+*.launch
+.env
+.env.*
+*.log
+.DS_Store
+
+.idea/
+.vscode/
+*.iml
+Thumbs.db
